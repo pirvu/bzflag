@@ -40,7 +40,7 @@ RUN mkdir -p build-server && cd build-server && \
     make -j$(nproc) bzfs
 
 # ── Stage 3: Runtime ────────────────────────────────────────────────
-FROM node:20-alpine
+FROM node:24.22.3-alpine
 
 RUN apk add --no-cache libcurl c-ares zlib libstdc++ libgcc
 
